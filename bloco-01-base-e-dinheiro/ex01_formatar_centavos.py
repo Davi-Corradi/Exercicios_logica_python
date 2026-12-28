@@ -28,6 +28,6 @@ for numero in numeros_inteiros:
     valor_final = f"{sinal}R$ {valor_sem_sinal}"
     numeros_formatados.append(valor_final)
 
-    print(f"Numeros formatados: {sinal:>1}R$ {valor_sem_sinal}")
+    print(f"Números formatados: {sinal:>1}R$ {valor_sem_sinal}")
 
-print(f"\nFormatacao por lista:", numeros_formatados)
+print(f"\nFormatação por lista:", numeros_formatados)
